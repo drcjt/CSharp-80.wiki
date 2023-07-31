@@ -5,3 +5,13 @@ Although an initial attempt was made to support multidimensional arrays it becam
 
 # Generics
 Generics are not currently supported in CSharp-80, although there is limited support for generic methods. Adding support for full generic types would be useful as it should unlock the use of Span<T> types which could be very useful in the cpu/memory limited platforms that CSharp-80 targets.
+
+# Native size types
+The native-size types (native int, native unsigned int, O, and &) are a mechanism in the CLI for deferring the choice of a value’s size. These data types exist as CIL types; CSharp-80 maps all of these to int16 as opposed to int32 or int64 in the normal .NET runtimes. This results in types such as IntPtr, UIntPtr, and unsafe pointer types all requiring only 2 bytes.
+
+# Garbage collection
+There is no support for garbage collection. Managed objects that require allocation on the heap make use of a simple bump pointer allocator.
+
+# Exceptions
+There is no support for exceptions currently.
+Although allocation of managed types on a heap is supported, there is no 
