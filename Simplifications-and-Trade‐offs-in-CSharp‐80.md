@@ -13,5 +13,4 @@ The native-size types (native int, native unsigned int, O, and &) are a mechanis
 There is no support for garbage collection. Managed objects that require allocation on the heap make use of a simple bump pointer allocator.
 
 # Exceptions
-There is no support for exceptions currently.
-Although allocation of managed types on a heap is supported, there is no 
+Currently a work in progress and requires the --exceptions option to be set. Exceptions can be be thrown, no support for exception handlers - all exceptions are dealt with as unhandled exceptions and dumped to the console causing the program to terminate.
