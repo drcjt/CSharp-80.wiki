@@ -7,3 +7,5 @@ The stack sits above the heap and starts at 0xA000 growing downwards.
 ![image](https://github.com/drcjt/CSharp-80/assets/5084481/89e2dd42-ce11-461b-992d-95d66a19640c)
 
 The location of the stack can be controlled via the --stackStart option.
+
+There is no support currently for RAM beyond 64k such as bank switching.
