@@ -18,7 +18,7 @@ If the method does not require different Z80 assembly code per platform then the
 
 Parameters are passed to the Z80 code on the stack in reverse order.
 
-Given that the target platforms do not support a concept of dynamic link library, dll, then currently the dllName in the DllImportAttribute constructor is ignored. However, in the future CSharp-80 may be enhanced to use the dllName to perhaps refer to a filename that will contain the Z80 Assembly code allowing users to provide native method implementations without modifying CSharp-80.
+Given that the target platforms do not support a concept of dynamic link library, dll, then currently the dllName in the DllImportAttribute constructor is ignored. However, in the future CSharp-80 may be enhanced to use the dllName to perhaps refer to a filename that will contain the Z80 Assembly code allowing users to provide native method implementations without modifying CSharp-80. The System.Runtime.InteropServices.Libraries.Runtime string has been created as a placeholder to pass in as the dllName but it doesn't really matter what string is used for dllName currently.
 
 # InternalCall methods
 These are parts of the runtime that are implemented using native Z80 assembly code. If the method has both the InternalCall and RuntimeImport attributes then the name specified in the RuntimeImport attribute is used as the name of the Z80 assembly code routine to be invoked.
